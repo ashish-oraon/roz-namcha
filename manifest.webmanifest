@@ -1,2 +1,2 @@
-{ "name": "Roz Namcha", "short_name": "Roz Namcha", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f1eef6", "theme_color": "#2f6b4f",
+{ "name": "Roz Namcha", "short_name": "Roz Namcha", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f3f1f7", "theme_color": "#111111",
   "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }] }
