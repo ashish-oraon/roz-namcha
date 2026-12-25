@@ -1,5 +1,5 @@
 // Keeps the app's own files on the device. Your data never passes through here: requests to Google are left alone.
-const CACHE = 'roz-cd3952c7159b', FILES = ["./","./inter-latin-wght-normal-B-_oQOMI.woff2","./index-Dtj-QwBC.css","./index-DKk-ogGt.js","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon.svg","./manifest.webmanifest"];
+const CACHE = 'roz-e34646d42d8b', FILES = ["./","./inter-latin-wght-normal-B-_oQOMI.woff2","./index-Dtj-QwBC.css","./index-CdjLBIor.js","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon.svg","./manifest.webmanifest"];
 const OWN = { cacheName: CACHE, ignoreVary: true };
 const fresh = url => fetch(url, { cache: 'no-cache' });
 
